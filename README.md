@@ -16,7 +16,7 @@
 ### 国内云盘分流
 
 - **baidu**：https://pan.baidu.com/s/1NB6Ja5ab2XLrr-9koDaywg（提取码：`ervd`）
-- **feishu**：https://my.feishu.cn/docx/VF0udCF0loVvW0xHPbjcXuzdnKh
+- **feishu**：https://my.feishu.cn/docx/SzqcdJDIZoN3QTx1hcVc1Dx0nSc
 
 ## 更新日志 (`v4.1.7`)
 
